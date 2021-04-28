@@ -1,0 +1,20 @@
+sequenceDiagram
+    participant U as User
+    participant E as Ethereum ERC20 Contract
+    participant LC as Ethereum Locking Contract
+    participant S as Signers
+    participant IPFS
+    participant M as Tezos Minter
+    participant F as Tezos FA2
+    U->>+M: Call unwrap entrypoint
+    M->>M: Updates fees ledger
+    M->>F: Call Burn for users tokens
+    M->>-F: Call Mint for fees
+    M->>+S: Transaction observed 
+    S->>S: Sign
+    S->>-IPFS: Publish signature
+    U->>IPFS: Fetch signatures
+    U->>+LC: Call execTransaction method
+    LC->>LC: Check signatures
+    LC->>-E: Call transfer
+    

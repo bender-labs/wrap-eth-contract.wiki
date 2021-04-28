@@ -1,0 +1,18 @@
+ifdef::env-github,env-browser[:relfilesuffix:]
+
+= WRAP protocol ethereum contract
+
+Here you will find some more details about WRAP protocol Ethereum locking contract. 
+
+Locking:: The locking contract. Deals with ERC20 and ERC 721 wrapping and unwrapping.
+<<Locking#,Read more>>
+
+== General design
+
+=== Wrapping
+
+image::diag/wrap.mermaid.svg[]
+
+=== Unwrapping
+
+image::diag/unwrap.mermaid.svg[]
