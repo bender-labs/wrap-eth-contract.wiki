@@ -15,6 +15,7 @@ endif::[]
 * The contract owns tokens wrapped by users.
 * The contract maintains two special roles : *owner*, *administrator*
 * The contract maintains a map of owners, responsible to sign every unwrap asked by users on the Tezos side.
+* The contract transfers tokens to users to finalize the unwrap process.
 * Administrator role manages the current owners list.
 
 == Wrap methods
